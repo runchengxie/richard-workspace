@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 338" fill="none">
+<defs><pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.3" fill="#aac3ac"/></pattern></defs>
+<rect x="14" y="14" width="392" height="310" rx="110" fill="url(#dots)"/>
+<g stroke="#17392e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-9 170 168)">
+<path d="M49 238V71q0-13 13-13h89l26 25h105q12 0 12 12v143Z" fill="#0d7559"/>
+<rect x="78" y="76" width="185" height="167" rx="8" fill="#d6edd4"/>
+<rect x="103" y="47" width="172" height="181" rx="8" fill="#fffdf4"/>
+<path d="M128 75h53m-53 16h123m-123 16h94"/>
+<path d="M49 239l12-99q1-13 14-13h220q13 0 11 14l-14 102q-2 12-15 12H63q-15 0-14-16Z" fill="#87c6a0"/>
+<path d="M83 159h27" stroke-width="7"/>
+</g>
+<g transform="rotate(9 278 219)">
+<rect x="171" y="156" width="195" height="125" rx="9" fill="#ffba72"/>
+<path d="m175 277 77-64h34l76 64" fill="#ffd29d"/>
+<path d="m174 160 86 70q8 6 17 0l86-70" fill="#ffe2bc"/>
+</g>
+<path d="M312 96h52m-13-13 13 13-13 13M375 125h-52m13 13-13-13 13-13"/>
+<path d="M62 298h68m-43 13h24"/>
+</g></svg>
